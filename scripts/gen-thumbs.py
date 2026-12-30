@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Sinh thumbnail bài viết bằng hình vẽ tự tạo, không dùng ảnh của bên thứ ba.
 
-    python3 scripts/gen-thumbs.py content-7.json
+    python3 scripts/gen-thumbs.py content-14.json
 
 Đọc gói nội dung, với mỗi bài có id nằm trong ICONS thì vẽ ảnh 246x180 gồm
 nền gradient theo màu category và một icon line-art trắng ở giữa, xuất JPEG.
@@ -86,7 +86,7 @@ def magick_args(color: str, path_d: str, out: Path) -> list:
 
 
 def main() -> int:
-    pkg_path = ROOT / (sys.argv[1] if len(sys.argv) > 1 else "content-7.json")
+    pkg_path = ROOT / (sys.argv[1] if len(sys.argv) > 1 else "content-14.json")
     pkg = json.loads(pkg_path.read_text(encoding="utf-8"))
     cat = {(t["id"], c["id"]): c for t in pkg["topics"] for c in t["categories"]}
 

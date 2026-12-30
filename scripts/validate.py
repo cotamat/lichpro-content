@@ -5,7 +5,7 @@ Cài đúng các điều kiện hợp lệ ở PRODUCT.md §1.9 của app, cộn
 tra chỉ làm được ở phía nội dung (file trang có tồn tại không, ảnh có tồn tại
 không). App từ chối *toàn bộ* gói không hợp lệ, nên một lỗi ở đây là lỗi chặn.
 
-    python3 scripts/validate.py content-1.json
+    python3 scripts/validate.py content-14.json
 """
 import json
 import re
@@ -158,4 +158,4 @@ def main(path: str) -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv[1] if len(sys.argv) > 1 else "content-1.json"))
+    sys.exit(main(sys.argv[1] if len(sys.argv) > 1 else "content-14.json"))
